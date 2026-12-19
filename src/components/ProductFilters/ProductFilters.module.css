@@ -1,0 +1,12 @@
+.filters { display: flex; flex-wrap: wrap; gap: 18px var(--space); margin-bottom: var(--space); font-weight: 600; }
+.filters > * { display: flex; align-items: center; gap: 16px; }
+.filters input, .filters select { height: 36px; border: 1px solid var(--line); background: white; border-radius: 6px; padding: 0 14px; font-size: 16px; font-weight: 500; }
+.filters input { width: 112px; }
+.filters input[type=checkbox] { width: 36px; margin: 0; cursor: pointer; appearance: none; }
+.filters input:checked { background: var(--green); color: white; border-color: var(--green); position: relative; }
+.filters input:checked::after { content: '✓'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; }
+.filters select { width: 200px; }
+@media (max-width: 550px) {
+  .filters > * { gap: 10px; }
+  .filters input { width: 28vw; padding: 0 8px; }
+}

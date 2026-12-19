@@ -1,0 +1,11 @@
+.form { display: grid; gap: 16px; }
+.form input { display: block; width: 100%; height: 58px; border: 1px solid var(--line); background: white; border-radius: 6px; padding: 0 var(--gap); }
+.form input::placeholder { color: var(--grey); opacity: 1; }
+.form p { font-size: 15px; color: #a02211; margin-top: 6px; }
+.form button { margin-top: 16px; }
+.discount input { border-color: white; background: transparent; color: white; }
+.discount input::placeholder, .discount p { color: white; }
+.discount button, .form button:disabled { background: white; color: var(--dark); opacity: 1; }
+.form button:disabled { border: 1px solid var(--dark); }
+.discount button:enabled:hover { color: white; }
+@media (max-width: 760px) { .form input { height: 50px; } }

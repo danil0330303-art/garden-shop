@@ -1,0 +1,4 @@
+.page { padding-top: var(--section); text-align: center; }
+.page img { width: 710px; margin: 0 auto var(--gap); }
+.page p { color: var(--grey); margin: 16px 0 var(--gap); }
+.page a { padding-inline: 56px; }

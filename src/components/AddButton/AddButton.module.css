@@ -1,0 +1,2 @@
+.add { width: 100%; }
+.add:disabled { background: white; color: var(--dark); border: 1px solid var(--dark); opacity: 1; }

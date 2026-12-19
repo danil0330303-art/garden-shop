@@ -1,0 +1,7 @@
+.prices { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; }
+.prices strong { font-weight: 600; font-size: clamp(30px, 2.8vw, 40px); line-height: 1.1; }
+.prices del { color: var(--grey); }
+.large { column-gap: 32px; }
+.large strong { font-weight: 700; font-size: clamp(44px, 4.65vw, 64px); }
+.large del { font-size: clamp(28px, 2.8vw, 40px); }
+.large span { align-self: flex-start; margin-left: -16px; background: var(--green); color: white; padding: 4px 8px; border-radius: 6px; }
